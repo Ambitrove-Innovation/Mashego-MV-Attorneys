@@ -20,7 +20,7 @@ export function Testimonials() {
         <div className="grid md:grid-cols-3 gap-8">
           {TESTIMONIALS.map((testimonial, index) => (
             <FadeUp key={testimonial.id} delay={index * 0.15}>
-              <div className="glass p-10 rounded-[2rem] h-full flex flex-col border border-white/5 relative group hover:border-brand-gold/20 transition-all duration-500">
+              <div className="glass p-10 rounded-4xl h-full flex flex-col border border-white/5 relative group hover:border-brand-gold/20 transition-all duration-500">
                 <div className="mb-8">
                   <Quote className="w-10 h-10 text-brand-gold/20 group-hover:text-brand-gold/40 transition-colors" />
                 </div>
@@ -34,7 +34,7 @@ export function Testimonials() {
                     <img
                       src={testimonial.image}
                       alt={testimonial.name}
-                      className="w-14 h-14 rounded-2xl object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                      className="w-14 h-14 rounded-2xl object-cover transition-all duration-500"
                     />
                   )}
                   <div>
